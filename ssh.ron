@@ -1,0 +1,5 @@
+Config(
+  config_file: Some("~/.ssh/config"),
+  known_hosts_file: Some("~/.ssh/known_hosts"),
+  terminal_command: Some("runinterm")
+)

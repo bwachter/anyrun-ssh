@@ -1,0 +1,19 @@
+[package]
+name = "anyrun-ssh"
+version = "0.1.0"
+edition = "2021"
+description = "The crate for building plugins for Anyrun"
+license = "GPL-3.0"
+homepage = "https://github.com/anyrun-org/plugin"
+repository = "https://github.com/anyrun-org/plugin"
+readme = "README.md"
+
+[lib]
+crate-type = ["cdylib"] # Required to build a dynamic library that can be loaded by anyrun
+
+[dependencies]
+abi_stable = "0.11.1"
+anyrun-plugin = { git = "https://github.com/Kirottu/anyrun" }
+simple-home-dir = { version = "0.1.4", features = ["expand_tilde"] }
+ron = "0.8.0"
+serde = { version = "1.0.159", features = ["derive"] }
