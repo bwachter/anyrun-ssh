@@ -13,7 +13,7 @@ crate-type = ["cdylib"] # Required to build a dynamic library that can be loaded
 
 [dependencies]
 abi_stable = "0.11.1"
-anyrun-plugin = { git = "https://github.com/Kirottu/anyrun" }
+anyrun-plugin = { git = "https://github.com/anyrun-org/anyrun" }
 simple-home-dir = { version = "0.1.4", features = ["expand_tilde"] }
 ron = "0.8.0"
 serde = { version = "1.0.159", features = ["derive"] }

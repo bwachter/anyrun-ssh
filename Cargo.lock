@@ -62,7 +62,7 @@ dependencies = [
 [[package]]
 name = "anyrun-macros"
 version = "25.12.0"
-source = "git+https://github.com/Kirottu/anyrun#a289cd0827fcf3b575f3425af8c9fcace660536b"
+source = "git+https://github.com/anyrun-org/anyrun#a289cd0827fcf3b575f3425af8c9fcace660536b"
 dependencies = [
  "quote",
  "syn 2.0.117",
@@ -71,7 +71,7 @@ dependencies = [
 [[package]]
 name = "anyrun-plugin"
 version = "25.12.0"
-source = "git+https://github.com/Kirottu/anyrun#a289cd0827fcf3b575f3425af8c9fcace660536b"
+source = "git+https://github.com/anyrun-org/anyrun#a289cd0827fcf3b575f3425af8c9fcace660536b"
 dependencies = [
  "abi_stable",
  "anyrun-interface",
